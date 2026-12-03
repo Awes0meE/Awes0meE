@@ -31,7 +31,7 @@
 | 技术栈第二行（嵌入式与硬件） | ST、TI、亚德诺、乐鑫、雅特力、Arduino、Keil、LVGL、Altium、Cadence、KiCad、EasyEDA、SolidWorks | 同上 |
 | 技术栈第三行（软件与工具） | TS、JS、HTML、CSS、React、Tauri、Node.js、Vite、SQLite、Qt、Linux、Git | 同上 |
 | 技术栈悬停说明 | 每个图标一句英文说明，例如 C — systems programming language | `ROWS` 里每一项的第三个字段；手机上没有悬停，看不到 |
-| 统计卡片标题 | Alvin Li's GitHub Stats | 自动读取你 GitHub 资料里的名字 |
+| 统计卡片标题 | Alvin Li's GitHub Stats | 自动读取你 GitHub 资料里的名字；卡片由 `tools/github_stats.py` 每天自动生成，不计入 star 的仓库加到它的 `EXCLUDE_REPOS` |
 
 在 `README.md` 里搜 ✏️ 就能找到每一处可以改的地方。
 

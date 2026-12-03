@@ -121,12 +121,12 @@ Robotic-systems hardware and embedded engineer. I work from schematic and PCB la
 
 ## GitHub
 
-<!-- stats 卡片由 github-stats-extended.vercel.app 实时生成，服务端会缓存约 3 天，GitHub 图片代理再缓存一层，所以数字会滞后。想立刻刷新就把三条链接末尾的 v= 改成今天日期 -->
+<!-- stats 卡片：tools/github_stats.py 每天由 .github/workflows/snake.yml 生成到 output 分支，数字最多晚一天。统计口径见那个脚本开头的说明 -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Awes0meE&hide_rank=true&show_icons=true&hide_border=true&bg_color=11110F&title_color=FF7400&icon_color=66CCFF&text_color=FAFAFA&ring_color=66CCFF&hide=contribs&include_all_commits=false&v=20261203">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Awes0meE&hide_rank=true&show_icons=true&bg_color=FFFFFF&title_color=2563EB&icon_color=38BDF8&text_color=1E3A8A&ring_color=2563EB&border_color=E5E7EB&hide=contribs&include_all_commits=false&v=20261203">
-    <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=Awes0meE&hide_rank=true&show_icons=true&bg_color=FFFFFF&title_color=2563EB&icon_color=38BDF8&text_color=1E3A8A&ring_color=2563EB&border_color=E5E7EB&hide=contribs&include_all_commits=false&v=20261203" height="165">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Awes0meE/Awes0meE/output/github-stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Awes0meE/Awes0meE/output/github-stats.svg">
+    <img alt="GitHub stats" src="https://raw.githubusercontent.com/Awes0meE/Awes0meE/output/github-stats.svg" height="165">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Awes0meE&hide_border=true&background=11110F&ring=66CCFF&fire=FF7400&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=66CCFF&sideLabels=FAFAFA&dates=9A9A9A&stroke=333333">
@@ -135,7 +135,7 @@ Robotic-systems hardware and embedded engineer. I work from schematic and PCB la
   </picture>
 </p>
 
-<!-- 贪吃蛇：.github/workflows/snake.yml 每天和每次推送到 main 时重新生成到 output 分支。仓库 60 天没有动静时 GitHub 会暂停定时任务，到 Actions 页面重新启用即可 -->
+<!-- 贪吃蛇：和上面的 stats 卡片一起，由 .github/workflows/snake.yml 每天和每次推送到 main 时重新生成到 output 分支。仓库 60 天没有动静时 GitHub 会暂停定时任务，到 Actions 页面重新启用即可 -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Awes0meE/Awes0meE/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Awes0meE/Awes0meE/output/github-snake.svg">

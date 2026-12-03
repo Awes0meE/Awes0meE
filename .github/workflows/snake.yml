@@ -1,7 +1,8 @@
-name: generate snake
+name: generate profile assets
 
-# Builds the contribution-snake SVGs used at the bottom of README.md and
-# publishes them to the `output` branch. Uses GITHUB_TOKEN only (no PAT).
+# Builds the GitHub stats cards (tools/github_stats.py) and the contribution
+# snake used in README.md, and publishes them to the `output` branch.
+# Uses GITHUB_TOKEN only (no PAT), so only public data is counted.
 # Note: GitHub pauses scheduled workflows in public repos after 60 days with
 # no repository activity. The push trigger below re-runs it on any README edit;
 # otherwise re-enable it from the Actions tab.
@@ -25,6 +26,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
+      # Runs first: if the API call fails, the job stops before publishing
+      # and the `output` branch keeps yesterday's cards.
+      - name: generate github stats cards
+        run: python3 tools/github_stats.py dist "${{ github.repository_owner }}"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: generate github-snake svgs
         uses: Platane/snk/svg-only@v3
         with:
@@ -40,6 +50,6 @@ jobs:
         with:
           target_branch: output
           build_dir: dist
-          commit_message: "chore(snake): regenerate contribution snake"
+          commit_message: "chore(assets): regenerate stats cards and snake"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
