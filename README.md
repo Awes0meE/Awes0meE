@@ -121,11 +121,12 @@ Robotic-systems hardware and embedded engineer. I work from schematic and PCB la
 
 ## GitHub
 
+<!-- stats 卡片由 github-stats-extended.vercel.app 实时生成，服务端会缓存约 3 天，GitHub 图片代理再缓存一层，所以数字会滞后。想立刻刷新就把三条链接末尾的 v= 改成今天日期 -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Awes0meE&hide_rank=true&show_icons=true&hide_border=true&bg_color=11110F&title_color=FF7400&icon_color=66CCFF&text_color=FAFAFA&ring_color=66CCFF&hide=contribs&include_all_commits=false">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Awes0meE&hide_rank=true&show_icons=true&bg_color=FFFFFF&title_color=2563EB&icon_color=38BDF8&text_color=1E3A8A&ring_color=2563EB&border_color=E5E7EB&hide=contribs&include_all_commits=false">
-    <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=Awes0meE&hide_rank=true&show_icons=true&bg_color=FFFFFF&title_color=2563EB&icon_color=38BDF8&text_color=1E3A8A&ring_color=2563EB&border_color=E5E7EB&hide=contribs&include_all_commits=false" height="165">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Awes0meE&hide_rank=true&show_icons=true&hide_border=true&bg_color=11110F&title_color=FF7400&icon_color=66CCFF&text_color=FAFAFA&ring_color=66CCFF&hide=contribs&include_all_commits=false&v=20261203">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Awes0meE&hide_rank=true&show_icons=true&bg_color=FFFFFF&title_color=2563EB&icon_color=38BDF8&text_color=1E3A8A&ring_color=2563EB&border_color=E5E7EB&hide=contribs&include_all_commits=false&v=20261203">
+    <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=Awes0meE&hide_rank=true&show_icons=true&bg_color=FFFFFF&title_color=2563EB&icon_color=38BDF8&text_color=1E3A8A&ring_color=2563EB&border_color=E5E7EB&hide=contribs&include_all_commits=false&v=20261203" height="165">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Awes0meE&hide_border=true&background=11110F&ring=66CCFF&fire=FF7400&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=66CCFF&sideLabels=FAFAFA&dates=9A9A9A&stroke=333333">
